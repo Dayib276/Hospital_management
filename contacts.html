@@ -1,11 +1,79 @@
-<!DOCTYPE html>
+ <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title></title>
+  <link rel="stylesheet" href="contacts.css" />
 </head>
 <body>
-    
+    <!-- ======= NAVIGATION BAR ======= -->
+  <nav class="navbar">
+    <div class="logo">AstraCare Hospital</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="specialists.html">Specialists</a></li>
+      <li><a href="appointments.html">Appointment</a></li>
+      <li><a href="contacts.html">Contact</a></li>
+      <li><a href="about.html">About Us</a></li>
+
+    </ul>
+  </nav>
+
+      <header id="home">
+    <h1>AstraCare Hospital</h1>
+    <p>Compassion • Expertise • Innovation</p>
+  <main class="container">
+    <div class="card" role="region" aria-labelledby="contact-heading">
+      <header>
+        <h1 id="contact-heading">Contact Us</h1>
+        <p class="lead">Have a question or want to work together? Send us a message — we'll reply within 1–2 business days.</p>
+      </header>
+
+      <form id="contactForm" novalidate>
+        <div>
+          <label for="name">Full name<span aria-hidden="true"> *</span></label>
+          <input id="name" name="name" type="text" inputmode="text" autocomplete="name" required aria-required="true" />
+          <div id="nameError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div>
+          <label for="email">Email<span aria-hidden="true"> *</span></label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required aria-required="true" />
+          <div id="emailError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div>
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" />
+          <div id="phoneError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" />
+        </div>
+
+        <div class="full">
+          <label for="message">Message<span aria-hidden="true"> *</span></label>
+          <textarea id="message" name="message" required aria-required="true" placeholder="Tell us what you need..."></textarea>
+          <div id="messageError" class="error" aria-live="polite"></div>
+        </div>
+
+        <div class="full actions">
+          <button id="submitBtn" type="submit">Send message</button>
+          <div id="formStatus" role="status" aria-live="polite"></div>
+        </div>
+      </form>
+
+      <footer style="margin-top:18px;color:var(--muted);font-size:0.9rem">
+        Or email us directly at <a href="mailto:hello@example.com">astracare@gmail.com</a>
+      </footer>
+    </div>
+  </main>
+  <footer id="contact">
+    &copy; 2025 AstraCare Hospital | All Rights Reserved | Call: +254 741472150
+  </footer>
+
 </body>
 </html>
