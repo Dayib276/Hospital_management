@@ -229,3 +229,65 @@ footer {
     align-items: center;
   }
 }
+
+
+/* === General Navbar Styles === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004a7c;
+  color: white;
+  padding: 15px 25px;
+  position: relative;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #00bcd4;
+}
+
+.menu-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  display: none; /* hidden by default */
+}
+
+.hide {
+  display: none;
+}
+
+/* === Small screen styles === */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block; /* show menu icons */
+  }
+
+  .nav-links {
+    display: none; /* hide the menu by default */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #006bb3;
+    width: 200px;
+    padding: 15px;
+    border-radius: 10px 0 0 10px;
+  }
+
+  .nav-links.show {
+    display: flex; /* show when toggled */
+  }
+}
